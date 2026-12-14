@@ -3,5 +3,6 @@ window.KK_CONFIG = {
   apiUrl: "https://script.google.com/macros/s/AKfycbwlQP1cKwq9Xkk3ZJLNx2ioBj8unGH_cN0ekez3uE07XdaRsMC4Kwlnc4H5mKMjKuk-/exec",
   instagram: 'koki_changwani',
   siteUrl: "https://kokiandkhabib.github.io",
+  gateUrl: "https://script.google.com/macros/s/AKfycbz1Ep0e4cwTkmR-LJFAcwMhw--JUVTZQvl2wzUFJy8Vv0KClshPVAhfAEjVGnlMxlUvng/exec",
   version: "1.0.0"
 };
